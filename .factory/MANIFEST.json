@@ -1,0 +1,38 @@
+{
+  "cliSha256": "7465c677b8c7ede45c8805948f253259a694f1ab8ae4fc15c8e42247292cf21d",
+  "factoryVersion": "1.0.0",
+  "files": {
+    ".claude/agents/reviewer.md": "afe6b657a6faf48062d15209a3fff2f6804537fa8899ede4b099ff0fc84609fb",
+    ".claude/skills/factory-build/SKILL.md": "c660685a213ddde21e12c38d7833d2feeb8f7ae5176acd9ca0a51a7245f66786",
+    ".claude/skills/factory-checkpoint/SKILL.md": "773a6147ebbffc52599c94c07662369086bad486f990d3d1261f84e80fd1e787",
+    ".claude/skills/factory-deploy/SKILL.md": "7040d887f1cfb7969a30ba820bfed838f84c01f18a8d8699dcd9fed4e6efbd40",
+    ".claude/skills/factory-intake/SKILL.md": "e65e39664bb0838b017065b9ba22eb211f63be55ca5510d535777d012f667dae",
+    ".claude/skills/factory-plan/SKILL.md": "ab69df3a5a4066e8ffa4ca996438b10345dc7999aaa599f2627dc8955feb988b",
+    ".claude/skills/factory-verify/SKILL.md": "d8c93525a8ab7ed6996db0e950ab4ad13fa698656fcb7d583ccc7ec47636bbc9",
+    ".github/workflows/factory.yml": "cccd3e507382598c4990406e7c4ae6e783d4993abe0bdfb0e1d0f74337033bf4"
+  },
+  "harness": "claude-code",
+  "thirdParty": [
+    {
+      "license": "MIT",
+      "name": "zod",
+      "reviewedAt": "2026-12-09",
+      "source": "https://www.npmjs.com/package/zod/v/4.6.7",
+      "version": "4.6.7"
+    },
+    {
+      "license": "ISC",
+      "name": "yaml",
+      "reviewedAt": "2026-12-09",
+      "source": "https://www.npmjs.com/package/yaml/v/2.9.1",
+      "version": "2.9.1"
+    },
+    {
+      "license": "MIT",
+      "name": "picomatch",
+      "reviewedAt": "2026-12-09",
+      "source": "https://www.npmjs.com/package/picomatch/v/4.0.7",
+      "version": "4.0.7"
+    }
+  ]
+}
