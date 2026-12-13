@@ -42,6 +42,7 @@ async function handle(store: TodoStore, req: IncomingMessage, res: ServerRespons
 
   if (method === 'GET' && path === '/health') return send(res, 200, { status: 'ok' });
   if (method === 'GET' && path === '/todos') return send(res, 200, store.list());
+  if (method === 'GET' && path === '/todos/count') return send(res, 200, { count: store.list().length });
   if (method === 'POST' && path === '/todos') {
     const body = await readJson(req);
     const title = typeof body === 'object' && body !== null ? (body as Record<string, unknown>)['title'] : undefined;
