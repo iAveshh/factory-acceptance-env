@@ -32,6 +32,21 @@ describe('server', () => {
     expect(await r.json()).toEqual([]);
   });
 
+  it('GET /todos/count is 0 on a fresh server', async () => {
+    const r = await fetch(`${base}/todos/count`);
+    expect(r.status).toBe(200);
+    expect(await r.json()).toEqual({ count: 0 });
+  });
+
+  it('GET /todos/count counts completed todos too', async () => {
+    await post(JSON.stringify({ title: 'a' }));
+    await post(JSON.stringify({ title: 'b' }));
+    await fetch(`${base}/todos/1/complete`, { method: 'PATCH' });
+    const r = await fetch(`${base}/todos/count`);
+    expect(r.status).toBe(200);
+    expect(await r.json()).toEqual({ count: 2 });
+  });
+
   it('POST /todos creates (201) and the todo is listed', async () => {
     const r = await post(JSON.stringify({ title: ' write tests ' }));
     expect(r.status).toBe(201);
