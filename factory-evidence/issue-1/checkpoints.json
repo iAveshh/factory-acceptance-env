@@ -30,5 +30,11 @@
     "source": "reviewer-subagent",
     "summary": "APPROVE: diff adds read-only GET /todos/count returning {count: store.list().length}, tests cover spec criteria 1-7; npm test and npm run build exit 0 with 28/28 passing; review.md and security.md agree with the diff; no secrets, dependency changes or unrelated edits. Tests get a fresh TodoStore via beforeEach.",
     "at": "2026-12-13T09:31:56.051Z"
+  },
+  {
+    "id": "pre-deploy",
+    "source": "reviewer-subagent",
+    "summary": "APPROVE. Evidence complete for issue-1 (medium tier). Tests 28/28 and tsc exit 0 recorded; review.md and security.md show no blocking issues. Verify commit changes only factory-evidence/issue-1. Deploy targets staging, adds one read-only GET /todos/count route, no migrations, secrets or dependency changes, reversible by redeploying the prior tip. Minor note: pre-done checkpoint timestamp precedes the test run it cites; advisor pre-design and post-plan were unavailable and covered by the reviewer.",
+    "at": "2026-12-13T09:39:29.660Z"
   }
 ]
