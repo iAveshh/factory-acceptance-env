@@ -1,0 +1,15 @@
+[
+  {
+    "id": "pre-design",
+    "source": "advisor",
+    "summary": "",
+    "at": "2026-12-13T09:25:36.820Z",
+    "advisorError": "advisor unavailable: no /advisor command or advisor tool is available in this run"
+  },
+  {
+    "id": "pre-design",
+    "source": "reviewer-subagent",
+    "summary": "Reviewer verdict CONCERNS. Changes applied: added a completed-todo case to the non-empty test (criterion 3); made the test choice explicit (criteria 1 and 3); pinned the query-string and trailing-slash behaviour; count computed as store.list().length so only the two ticket files are touched; confirmed npm run build exists.",
+    "at": "2026-12-13T09:25:54.018Z"
+  }
+]
