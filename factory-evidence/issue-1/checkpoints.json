@@ -24,5 +24,11 @@
     "source": "reviewer-subagent",
     "summary": "Reviewer verdict: APPROVE. All AC1-AC8 map to tasks; test-first steps and expected results match the current code; no placeholders; commits stay green. Minor, non-blocking: AC4 is only checked on an empty store. No plan changes made. The reviewer read files only and did not run commands.",
     "at": "2026-12-13T09:29:24.316Z"
+  },
+  {
+    "id": "pre-done",
+    "source": "reviewer-subagent",
+    "summary": "APPROVE: diff adds read-only GET /todos/count returning {count: store.list().length}, tests cover spec criteria 1-7; npm test and npm run build exit 0 with 28/28 passing; review.md and security.md agree with the diff; no secrets, dependency changes or unrelated edits. Tests get a fresh TodoStore via beforeEach.",
+    "at": "2026-12-13T09:31:56.051Z"
   }
 ]
